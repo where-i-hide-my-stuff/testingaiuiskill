@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cedar Family Clinic — Dr. Layla Haddad</title>
+  <meta name="description" content="Cedar Family Clinic: family medicine, check-ups, pediatrics and vaccinations. Book an appointment online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="Cedar Family Clinic home">
+        <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="currentColor"/><path d="M14 7v14M7 14h14" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+        <span>Cedar Family Clinic</span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#doctor">Your doctor</a>
+        <a href="#hours">Hours</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn small" href="#book">Book a visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Family medicine · Beirut</p>
+          <h1>Care that knows your name, and your family's history.</h1>
+          <p class="lead">Unhurried appointments, clear answers and follow-up that actually happens. Same-week visits for most concerns.</p>
+          <div class="cta">
+            <a class="btn" href="#book">Book an appointment</a>
+            <a class="btn ghost" href="tel:+96110000000">Call +961 1 000 000</a>
+          </div>
+        </div>
+        <ul class="facts" aria-label="Clinic highlights">
+          <li><strong>15+</strong><span>years in practice</span></li>
+          <li><strong>Same week</strong><span>appointments</span></li>
+          <li><strong>EN · عربي · FR</strong><span>languages spoken</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="wrap">
+        <h2>Services</h2>
+        <div class="cards">
+          <article class="card"><h3>General check-ups</h3><p>Annual physicals, blood pressure, diabetes and cholesterol screening.</p></article>
+          <article class="card"><h3>Pediatrics</h3><p>Growth monitoring, vaccinations and everyday childhood illnesses.</p></article>
+          <article class="card"><h3>Chronic care</h3><p>Ongoing plans for asthma, hypertension, thyroid and more.</p></article>
+          <article class="card"><h3>Vaccinations</h3><p>Routine, travel and seasonal flu vaccines, with records kept for you.</p></article>
+          <article class="card"><h3>Minor procedures</h3><p>Wound care, stitches, ear cleaning and small skin treatments.</p></article>
+          <article class="card"><h3>Lab referrals</h3><p>Fast referrals to partner labs, with results reviewed in follow-up.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="doctor" class="section alt">
+      <div class="wrap doctor">
+        <div class="portrait" role="img" aria-label="Illustration of Dr. Layla Haddad">LH</div>
+        <div>
+          <h2>Meet Dr. Layla Haddad</h2>
+          <p>Dr. Haddad is a board-certified family physician who trained in Beirut and completed further training in preventive medicine. She believes good care starts with listening, so every standard visit is 30 minutes.</p>
+          <p class="muted">Sample content for demonstration. Replace with the real doctor's details.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="hours" class="section">
+      <div class="wrap two">
+        <div>
+          <h2>Opening hours</h2>
+          <table>
+            <caption class="sr">Weekly opening hours</caption>
+            <tbody>
+              <tr><th scope="row">Monday – Friday</th><td>9:00 – 17:00</td></tr>
+              <tr><th scope="row">Saturday</th><td>9:00 – 13:00</td></tr>
+              <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <h2>Find us</h2>
+          <p>Hamra Street, 3rd floor<br>Beirut, Lebanon</p>
+          <p>Phone: <a href="tel:+96110000000">+961 1 000 000</a><br>Email: <a href="mailto:hello@cedarclinic.example">hello@cedarclinic.example</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="section alt">
+      <div class="wrap book">
+        <div>
+          <h2>Book an appointment</h2>
+          <p>Choose a day and we'll confirm the exact time by phone or email within one working day.</p>
+        </div>
+        <form id="booking-form" novalidate>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-err">
+            <p class="err" id="name-err" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+961 70 123 456" required aria-describedby="phone-err">
+            <p class="err" id="phone-err" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="service">Reason for visit</label>
+            <select id="service" name="service" required aria-describedby="service-err">
+              <option value="">Select…</option>
+              <option>General check-up</option>
+              <option>Pediatrics</option>
+              <option>Chronic care follow-up</option>
+              <option>Vaccination</option>
+              <option>Something else</option>
+            </select>
+            <p class="err" id="service-err" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="date">Preferred date</label>
+            <input id="date" name="date" type="date" required aria-describedby="date-err">
+            <p class="err" id="date-err" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="notes">Notes <span class="muted">(optional)</span></label>
+            <textarea id="notes" name="notes" rows="3"></textarea>
+          </div>
+          <button class="btn" type="submit">Request appointment</button>
+          <p id="confirmation" class="ok" role="status" tabindex="-1" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="wrap narrow">
+        <h2>Common questions</h2>
+        <details><summary>Do I need a referral?</summary><p>No. You can book directly with the clinic.</p></details>
+        <details><summary>What should I bring?</summary><p>An ID, your insurance card if you have one, and any medications or recent lab results.</p></details>
+        <details><summary>Is this an emergency service?</summary><p>No. For emergencies, call 140 (Red Cross) or go to the nearest emergency department.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">© <span id="year">2026</span> Cedar Family Clinic · Demo website, not a real clinic.</div>
+  </footer>
+
+  <script src="validate.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

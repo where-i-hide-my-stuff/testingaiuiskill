@@ -1,0 +1,12 @@
+{
+  "name": "cedar-family-clinic",
+  "version": "1.0.0",
+  "description": "Small static website for a family clinic, with a validated booking form and tests.",
+  "scripts": {
+    "start": "npx serve .",
+    "test:unit": "node --test tests/validate.test.js",
+    "test:e2e": "node --test tests/booking.e2e.js",
+    "test": "node --test tests/validate.test.js tests/booking.e2e.js"
+  },
+  "devDependencies": { "playwright": "^1.63.0" }
+}
